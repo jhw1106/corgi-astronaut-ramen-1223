@@ -182,6 +182,12 @@ def draw():
     line(d,[(bx-150,by+62),(bx+150,by+62)],(255,220,150),10)
     for i in range(5):
         circle(d,bx-96+i*48,by+98,11,(255,220,150))
+    # a few escaped green-onion rings drifting up from the bowl,
+    # plus a broth shine so the surface reads as liquid, not flat
+    for (x,y) in [(640,545),(705,500),(845,470)]:
+        circle(d,x,y,13,None,(90,190,110),6)
+        circle(d,x,y,5,(200,240,205))
+    arc(d,(bx-140,by-30,bx+40,by+22),180,285,(255,255,255,190),6)
     # steam curls (zero-g wisp)
     for cx in (660,740,820):
         pts=[(cx+math.sin(i/5)*13,648-i*6) for i in range(11)]
